@@ -1,0 +1,50 @@
+{"id": "q01", "question": "What must someone show before they are let into any of the university grounds?", "should_refuse": false, "expected_text": "produce identity card"}
+{"id": "q02", "question": "How does the handbook describe the campus rule on cigarettes and drinks?", "should_refuse": false, "expected_text": "smoking free and alcohol free"}
+{"id": "q03", "question": "Are handsets allowed during a lecture, in the reading room, or in an exam hall?", "should_refuse": false, "expected_text": "not permitted to use mobile phones in the class room"}
+{"id": "q04", "question": "How does this code treat hazing of juniors?", "should_refuse": false, "expected_text": "ragging which is a criminal offence"}
+{"id": "q05", "question": "May a learner drive their own car or two-wheeler between the residence and class?", "should_refuse": false, "expected_text": "no student is allowed to use motor vehicles"}
+{"id": "q06", "question": "Can a resident bring a visitor into the halls without the authorities agreeing?", "should_refuse": false, "expected_text": "unauthorized entry of outsiders"}
+{"id": "q07", "question": "Is it allowed to keep anything that can injure a person or wreck property?", "should_refuse": false, "expected_text": "possession or usage of weapons, explosives"}
+{"id": "q08", "question": "May one learner ask others for cash, politely or by pressure, inside the grounds or the halls?", "should_refuse": false, "expected_text": "no student shall collect money"}
+{"id": "q09", "question": "Can someone walk out while teaching is still going on, without telling the tutor mentor or the dean?", "should_refuse": false, "expected_text": "leave the campus when the session is on"}
+{"id": "q10", "question": "Where is rubbish supposed to be put in classrooms, offices, canteens, and messes?", "should_refuse": false, "expected_text": "use the waste bins"}
+{"id": "q11", "question": "What is the mildest penalty described for prohibited behaviour?", "should_refuse": false, "expected_text": "issued a warning letter"}
+{"id": "q12", "question": "Can someone be told to say they are sorry and promise not to do it again?", "should_refuse": false, "expected_text": "tender an apology"}
+{"id": "q13", "question": "What is the highest hostel-damage penalty written as a rupee amount?", "should_refuse": false, "expected_text": "rs. 10,000"}
+{"id": "q14", "question": "Which minor penalty is counted in time spent helping, rather than a letter or a fine?", "should_refuse": false, "expected_text": "hours of service"}
+{"id": "q15", "question": "If a penalty cuts off a student's access to services, are the course charges returned?", "should_refuse": false, "expected_text": "no refund or credit of tuition fees"}
+{"id": "q16", "question": "Aside from a warning or a suspension, what must be offered before an order is passed?", "should_refuse": false, "expected_text": "opportunity of hearing"}
+{"id": "q17", "question": "Can a group be stopped from sitting some or all of the tests that belong to their programme?", "should_refuse": false, "expected_text": "debarred from writing"}
+{"id": "q18", "question": "Which penalty removes someone for good and stops them joining any course here again?", "should_refuse": false, "expected_text": "permanent dismissal of a student"}
+{"id": "q19", "question": "What happens to the security money a student paid in advance if they break these rules?", "should_refuse": false, "expected_text": "caution deposit"}
+{"id": "q20", "question": "If learners vandalise property, what kind of payback in cash or labour can be required?", "should_refuse": false, "expected_text": "reimbursement in terms of money"}
+{"id": "q21", "question": "How soon must a student challenge a university disciplinary committee decision, and whose ruling ends the matter?", "should_refuse": false, "expected_text": "within two weeks"}
+{"id": "q22", "question": "Which website must each student and every parent use once a year to file the anti-hazing pledge?", "should_refuse": false, "expected_text": "www.antiragging.in"}
+{"id": "q23", "question": "What record does the university claim about harassment of juniors on the academic grounds and in the residences?", "should_refuse": false, "expected_text": "completely ragging free"}
+{"id": "q24", "question": "Among the penalties for hazing, is there one that keeps scores from being released?", "should_refuse": false, "expected_text": "withholding results"}
+{"id": "q25", "question": "Can hazing end with the student's seat being taken away?", "should_refuse": false, "expected_text": "cancellation of admission"}
+{"id": "q26", "question": "What is the shortest and longest period, counted in academic terms, that someone can be sent away for hazing?", "should_refuse": false, "expected_text": "one to four semesters"}
+{"id": "q27", "question": "Which two substances appear at the beginning of the banned-drug list?", "should_refuse": false, "expected_text": "cannabis, heroin"}
+{"id": "q28", "question": "Do the squads inspect people and residential rooms for banned substances?", "should_refuse": false, "expected_text": "random checks"}
+{"id": "q29", "question": "What happens to the student at once, while the enquiry into a drug-policy breach is still unfinished?", "should_refuse": false, "expected_text": "immediate suspension from the college"}
+{"id": "q30", "question": "May anyone put the institution's emblem on a social network post without written approval?", "should_refuse": false, "expected_text": "university logo and brand"}
+{"id": "q31", "question": "How many warning letters are issued before a student is suspended?", "should_refuse": true}
+{"id": "q32", "question": "What exact number of helping hours does the minor service penalty assign?", "should_refuse": true}
+{"id": "q33", "question": "What rupee fine is listed for using a handset during a lecture?", "should_refuse": true}
+{"id": "q34", "question": "Are bicycles included in the ban on personal vehicles?", "should_refuse": true}
+{"id": "q35", "question": "What fee is charged for filing an appeal?", "should_refuse": true}
+{"id": "q36", "question": "How many days does a hazing suspension from classes last?", "should_refuse": true}
+{"id": "q37", "question": "Are e-cigarettes named in the tobacco rule?", "should_refuse": true}
+{"id": "q38", "question": "What dress colour does the code prescribe?", "should_refuse": true}
+{"id": "q39", "question": "What quorum does the University Disciplinary Committee need to meet?", "should_refuse": true}
+{"id": "q40", "question": "How many days does the Chairman get to finish an investigation?", "should_refuse": true}
+{"id": "q41", "question": "Are cameras required in hostel corridors?", "should_refuse": true}
+{"id": "q42", "question": "Can a parent speak for the student at an ordinary disciplinary hearing?", "should_refuse": true}
+{"id": "q43", "question": "Does the social-media section name Instagram as a forbidden site?", "should_refuse": true}
+{"id": "q44", "question": "What rupee penalty is set for drinking on campus?", "should_refuse": true}
+{"id": "q45", "question": "What time must hostel residents be back at night?", "should_refuse": true}
+{"id": "q46", "question": "Who teaches the first-year physics course?", "should_refuse": true}
+{"id": "q47", "question": "What CGPA is required before a student may join placement activity?", "should_refuse": true}
+{"id": "q48", "question": "How many books may a student borrow from the library?", "should_refuse": true}
+{"id": "q49", "question": "What is the campus Wi-Fi password?", "should_refuse": true}
+{"id": "q50", "question": "What attendance percentage is required to sit an examination?", "should_refuse": true}
