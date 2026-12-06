@@ -121,6 +121,18 @@ erDiagram
 
 Deleting a document deletes its passages. The original PDF or DOCX stays in `storage/`, not in these tables.
 
+## Models
+
+Both models are OpenAI. The names can be changed with `OPENAI_EMBEDDING_MODEL` and `OPENAI_CHAT_MODEL`.
+
+| Job | Model |
+|---|---|
+| Embed each passage and each question | `text-embedding-3-small` (1536 numbers) |
+| Rewrite the question into handbook wording | `gpt-4.1-mini` |
+| Write the answer from the retrieved passages | `gpt-4.1-mini` |
+
+The rewrite and the answer use temperature 0.
+
 ## Evaluation
 
 Latest run on the 12-page student conduct code. Fifty questions: 30 the PDF can answer, 20 it cannot. The wording does not copy the handbook.
