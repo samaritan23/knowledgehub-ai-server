@@ -120,3 +120,16 @@ erDiagram
 ```
 
 Deleting a document deletes its passages. The original PDF or DOCX stays in `storage/`, not in these tables.
+
+## Evaluation
+
+Latest run on the 12-page student conduct code. Fifty questions: 30 the PDF can answer, 20 it cannot. The wording does not copy the handbook.
+
+| Measure | Result |
+|---|---|
+| Retrieval hits | 29/30 |
+| Refusal decisions | 45/50 |
+| Time | 196 seconds |
+| Cost | $0.073345 |
+
+Cost is the OpenAI token charge for that run: embeddings plus the rewrite call and the answer call. `python -m knowledgehub.eval.run` writes the full case list to `knowledgehub/eval/report.json`.
