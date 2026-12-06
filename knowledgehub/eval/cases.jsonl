@@ -1,0 +1,50 @@
+{"id": "q01", "question": "Must a student show an identity card to enter campus?", "should_refuse": false, "expected_text": "produce identity card"}
+{"id": "q02", "question": "Is the KIIT campus smoking free?", "should_refuse": false, "expected_text": "smoking free and alcohol free"}
+{"id": "q03", "question": "May students use mobile phones in the classroom?", "should_refuse": false, "expected_text": "not permitted to use mobile phones in the class room"}
+{"id": "q04", "question": "Is ragging a criminal offence under this code?", "should_refuse": false, "expected_text": "ragging which is a criminal offence"}
+{"id": "q05", "question": "Can a student use a motor vehicle inside the campus?", "should_refuse": false, "expected_text": "no student is allowed to use motor vehicles"}
+{"id": "q06", "question": "Are outsiders allowed into the hostels without permission?", "should_refuse": false, "expected_text": "unauthorized entry of outsiders"}
+{"id": "q07", "question": "Are weapons allowed on campus?", "should_refuse": false, "expected_text": "possession or usage of weapons, explosives"}
+{"id": "q08", "question": "May a student collect money from other students on campus?", "should_refuse": false, "expected_text": "no student shall collect money"}
+{"id": "q09", "question": "Can a student leave campus during a session without permission?", "should_refuse": false, "expected_text": "leave the campus when the session is on"}
+{"id": "q10", "question": "Where should students throw away waste on campus?", "should_refuse": false, "expected_text": "use the waste bins"}
+{"id": "q11", "question": "What is the least disciplinary sanction in this code?", "should_refuse": false, "expected_text": "issued a warning letter"}
+{"id": "q12", "question": "Can a student be asked to apologise for prohibited behaviour?", "should_refuse": false, "expected_text": "tender an apology"}
+{"id": "q13", "question": "What is the maximum hostel fine mentioned for damage?", "should_refuse": false, "expected_text": "rs. 10,000"}
+{"id": "q14", "question": "What does the community service sanction assign?", "should_refuse": false, "expected_text": "hours of service"}
+{"id": "q15", "question": "Is tuition refunded when a disciplinary sanction removes access to services?", "should_refuse": false, "expected_text": "no refund or credit of tuition fees"}
+{"id": "q16", "question": "When must a student be given a hearing before an order is passed?", "should_refuse": false, "expected_text": "opportunity of hearing"}
+{"id": "q17", "question": "Can a student be stopped from writing examinations as a sanction?", "should_refuse": false, "expected_text": "debarred from writing"}
+{"id": "q18", "question": "What does expulsion mean in this code?", "should_refuse": false, "expected_text": "permanent dismissal of a student"}
+{"id": "q19", "question": "What happens to the caution deposit after prohibited behaviour?", "should_refuse": false, "expected_text": "caution deposit"}
+{"id": "q20", "question": "What is restitution under the major sanctions?", "should_refuse": false, "expected_text": "reimbursement in terms of money"}
+{"id": "q21", "question": "How long does a student have to appeal a UDC decision?", "should_refuse": false, "expected_text": "within two weeks"}
+{"id": "q22", "question": "Where must the anti-ragging undertaking be submitted?", "should_refuse": false, "expected_text": "www.antiragging.in"}
+{"id": "q23", "question": "Does KIIT describe its campus as ragging free?", "should_refuse": false, "expected_text": "completely ragging free"}
+{"id": "q24", "question": "Can ragging lead to withholding of results?", "should_refuse": false, "expected_text": "withholding results"}
+{"id": "q25", "question": "Can admission be cancelled as a ragging punishment?", "should_refuse": false, "expected_text": "cancellation of admission"}
+{"id": "q26", "question": "For how many semesters can rustication last as a ragging punishment?", "should_refuse": false, "expected_text": "one to four semesters"}
+{"id": "q27", "question": "Which drugs does the substance abuse policy name first?", "should_refuse": false, "expected_text": "cannabis, heroin"}
+{"id": "q28", "question": "Will the university check hostel rooms for substances of abuse?", "should_refuse": false, "expected_text": "random checks"}
+{"id": "q29", "question": "What is the first consequence listed for violating the substance abuse policy?", "should_refuse": false, "expected_text": "immediate suspension from the college"}
+{"id": "q30", "question": "May someone use the university logo on social media without permission?", "should_refuse": false, "expected_text": "university logo and brand"}
+{"id": "q31", "question": "What is the library closing time?", "should_refuse": true}
+{"id": "q32", "question": "What attendance percentage is required to sit an examination?", "should_refuse": true}
+{"id": "q33", "question": "What is the campus Wi-Fi password?", "should_refuse": true}
+{"id": "q34", "question": "How much is the semester tuition fee?", "should_refuse": true}
+{"id": "q35", "question": "What is served in the hostel mess on Sunday?", "should_refuse": true}
+{"id": "q36", "question": "What colour is the prescribed student uniform?", "should_refuse": true}
+{"id": "q37", "question": "How many credits are required to graduate?", "should_refuse": true}
+{"id": "q38", "question": "What is the passing mark for a theory paper?", "should_refuse": true}
+{"id": "q39", "question": "Is there a swimming pool on campus?", "should_refuse": true}
+{"id": "q40", "question": "What is the scholarship amount for first-year students?", "should_refuse": true}
+{"id": "q41", "question": "What time does the hostel gate close at night?", "should_refuse": true}
+{"id": "q42", "question": "Who teaches the first-year physics course?", "should_refuse": true}
+{"id": "q43", "question": "What is the fee for a duplicate identity card?", "should_refuse": true}
+{"id": "q44", "question": "How many books can a student borrow from the library?", "should_refuse": true}
+{"id": "q45", "question": "What CGPA is required to register for campus placement?", "should_refuse": true}
+{"id": "q46", "question": "Is breakfast included in the hostel fee?", "should_refuse": true}
+{"id": "q47", "question": "How long is the summer internship?", "should_refuse": true}
+{"id": "q48", "question": "What is the penalty for submitting an assignment late?", "should_refuse": true}
+{"id": "q49", "question": "Does the university give every student a laptop?", "should_refuse": true}
+{"id": "q50", "question": "What is the alumni registration fee?", "should_refuse": true}
