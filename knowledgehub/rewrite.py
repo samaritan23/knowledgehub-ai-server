@@ -2,14 +2,14 @@ import json
 
 from openai import OpenAI
 
-from knowledgehub.config import OPENAI_API_KEY, OPENAI_CHAT_MODEL
+from knowledgehub.config import CHAT_MODEL, LLM_API_KEY
 from knowledgehub.usage import add_chat_tokens
 
 
 def rewrite_question(question: str) -> str:
-    client = OpenAI(api_key=OPENAI_API_KEY)
+    client = OpenAI(api_key=LLM_API_KEY)
     response = client.chat.completions.create(
-        model=OPENAI_CHAT_MODEL,
+        model=CHAT_MODEL,
         response_format={"type": "json_object"},
         temperature=0,
         messages=[

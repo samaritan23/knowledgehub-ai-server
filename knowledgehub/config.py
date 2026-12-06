@@ -19,9 +19,9 @@ def _required(name: str) -> str:
 
 
 DATABASE_URL = _required("DATABASE_URL")
-OPENAI_API_KEY = _required("OPENAI_API_KEY")
-OPENAI_EMBEDDING_MODEL = _env("OPENAI_EMBEDDING_MODEL", "text-embedding-3-small")
-OPENAI_CHAT_MODEL = _env("OPENAI_CHAT_MODEL", "gpt-4.1-mini")
+LLM_API_KEY = _required("LLM_API_KEY")
+EMBEDDING_MODEL = _env("EMBEDDING_MODEL", "text-embedding-3-small")
+CHAT_MODEL = _env("CHAT_MODEL", "gpt-4.1-mini")
 
 STORAGE_DIR = ROOT / "storage"
 
