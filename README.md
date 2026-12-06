@@ -123,7 +123,7 @@ Deleting a document deletes its passages. The original PDF or DOCX stays in `sto
 
 ## Models
 
-Both models are OpenAI. The names can be changed with `OPENAI_EMBEDDING_MODEL` and `OPENAI_CHAT_MODEL`.
+Both models are OpenAI. Set `LLM_API_KEY`. The model names can be changed with `EMBEDDING_MODEL` and `CHAT_MODEL`.
 
 | Job | Model |
 |---|---|

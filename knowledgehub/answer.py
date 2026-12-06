@@ -3,7 +3,7 @@ import re
 
 from openai import OpenAI
 
-from knowledgehub.config import OPENAI_API_KEY, OPENAI_CHAT_MODEL
+from knowledgehub.config import CHAT_MODEL, LLM_API_KEY
 from knowledgehub.search import Passage, SearchResult, search
 from knowledgehub.usage import add_chat_tokens
 
@@ -46,9 +46,9 @@ def _write_answer(question: str, passages: list[Passage]) -> tuple[str, list[str
         f"id: {passage.chunk_id}\nfile: {passage.filename}\npage: {passage.page}\n{passage.text}"
         for passage in passages
     )
-    client = OpenAI(api_key=OPENAI_API_KEY)
+    client = OpenAI(api_key=LLM_API_KEY)
     response = client.chat.completions.create(
-        model=OPENAI_CHAT_MODEL,
+        model=CHAT_MODEL,
         temperature=0,
         response_format={"type": "json_object"},
         messages=[
